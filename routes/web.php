@@ -18,6 +18,9 @@ Route::get('/', function () {
 Route::get('/tentang', function () {
     return "Portal Akademik Versi 1.1";
 });
+Route::get('/kontak', function () {
+    return view('kontak');
+});
 
 Route::get('/salam', function () {
     return "Selamat Pagi! Saya sedang belajar Framework Laravel.";
