@@ -11,9 +11,12 @@ use App\Http\Controllers\LaporanController;
 use App\Http\Controllers\PerpusLaporanController;
 
 Route::get('/', function () {
-    return view('welcome');
+    return view('beranda');
 });
 
+Route::get('/tentang', function () {
+    return "Portal Akademik Versi 1.1";
+});
 
 Route::get('/salam', function () {
     return "Selamat Pagi! Saya sedang belajar Framework Laravel.";
