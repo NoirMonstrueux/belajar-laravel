@@ -9,6 +9,7 @@ use App\Http\Controllers\NilaiAkademikController;
 use App\Http\Controllers\PerpusPeminjamanController;
 use App\Http\Controllers\LaporanController;
 use App\Http\Controllers\PerpusLaporanController;
+use App\Http\Controllers\ProfilController;
 
 Route::get('/', function () {
     return view('beranda');
@@ -217,3 +218,5 @@ Route::prefix('perpus/laporan')->group(function () {
     Route::get('/pdf', [PerpusLaporanController::class, 'exportPdf']);
     Route::get('/excel', [PerpusLaporanController::class, 'exportExcel']);
 });
+
+Route::get('/profil', [ProfilController::class, 'index']);
